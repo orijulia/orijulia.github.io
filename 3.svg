@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Réteg_1" data-name="Réteg 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="#fff">
+  <g transform="translate(748.72 782.93) scale(.8) translate(-748.72 -782.93)">
+  <rect x="748.72" y="782.93" width="77.31" height="22.46" fill="none" stroke="#fff" stroke-linecap="round" stroke-miterlimit="10" stroke-width=".98"/>
+  <text transform="translate(758.4 798.6)" font-family="Rajdhani-Semibold, Rajdhani" font-size="12" font-weight="600" letter-spacing=".1em"><tspan x="0" y="0">AI AGENTS</tspan></text>
+  <text transform="translate(843.95 790.88)" font-family="Rajdhani-Semibold, Rajdhani" font-size="12" font-weight="600" letter-spacing=".1em"><tspan x="0" y="0">Deep Blue beats the world chess</tspan><tspan x="0" y="14.4">champion (1997)</tspan></text>
+  <text transform="translate(1062.98 790.88)" font-family="Rajdhani-Semibold, Rajdhani" font-size="12" font-weight="600"><tspan letter-spacing=".1em"><tspan x="0" y="0">Cynthia Breazeal develops first</tspan></tspan><tspan letter-spacing=".1em"><tspan x="0" y="14.4">robot that can simulate human</tspan></tspan><tspan letter-spacing=".1em"><tspan x="0" y="28.8">emotions with its face (2000)</tspan></tspan></text>
+  <text transform="translate(1278.99 790.88)" font-family="Rajdhani-Semibold, Rajdhani" font-size="12" font-weight="600"><tspan letter-spacing=".1em"><tspan x="0" y="0">Companies (Twitter, Facebook,</tspan></tspan><tspan letter-spacing=".1em"><tspan x="0" y="14.4">Netflix) start utilizing AI in</tspan></tspan><tspan letter-spacing=".1em"><tspan x="0" y="28.8">advertising and (UX) algorithms</tspan></tspan></text>
+  </g>
+</svg>

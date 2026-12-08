@@ -9,7 +9,7 @@ body {
 .workbar div {
         color: #000000;
         font-weight: bold;
-        background-color: rgb(156, 156, 165);
+        background-color: rgb(1, 1, 1);
         width: 1000px;
         font-size:14px;
     }
@@ -37,3 +37,53 @@ a:hover {
         text-decoration: none;
         color:rgb(250, 6, 6)
       }
+
+.folderstack {
+        display: grid;
+}
+
+.folderstack > img,
+.folderstack > a {
+        grid-area: 1 / 1;
+        width: 90%;
+        margin-top:500px;
+        transform: translateY(var(--stack-offset, 0px));
+        transition: transform 180ms ease-out;
+}
+
+.folderstack > a {
+        display: block;
+        width: 100%;
+}
+
+.folderstack img {
+        display: block;
+        width: 100%;
+        height: auto;
+        filter: drop-shadow(0 2px 4px rgb(0 0 0 / 40%));
+}
+
+.folder-02 { --stack-offset: -80px; }
+.folder-03 { --stack-offset: -160px; }
+.folder-04 { --stack-offset: -240px; }
+.folder-05 { --stack-offset: -320px; }
+.folder-06 { --stack-offset: -400px; }
+
+.folderstack > img:hover,
+.folderstack > a:hover {
+        transform: translateY(calc(var(--stack-offset, 0px) - 24px));
+}
+
+.folder-01 { z-index: 6; }
+.folder-02 { z-index: 5; }
+.folder-03 { z-index: 4; }
+.folder-04 { z-index: 3; }
+.folder-05 { z-index: 2; }
+.folder-06 { z-index: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+        .folderstack > img,
+        .folderstack > a {
+                transition: none;
+        }
+}

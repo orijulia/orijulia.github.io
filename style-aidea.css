@@ -1,4 +1,5 @@
 body {
+        isolation: isolate;
         background-image: linear-gradient(45deg,rgb(16, 10, 57), rgb(9, 83, 255));
         font-family: Helvetica;
         height: 5000px;
@@ -56,7 +57,7 @@ a:hover {
     gap:200px;
     width:525px;
     height: 0.3%;
-    background-color:rgb(1, 1, 1);
+    background-image: linear-gradient(90deg, rgb(1,1,1), rgb(29,64,198))
     }
 
 .projectdescription div {
@@ -86,7 +87,7 @@ a:hover {
     margin-right:1100px;
     margin-top:70px;
     gap:800px;
-    background-color:#020202;
+    background-image: linear-gradient(90deg, rgb(1,1,1), rgb(29,64,198))
     }
 
 .subtitles div {
@@ -109,11 +110,27 @@ a:hover {
     color:whitesmoke;
     }
 
+.workbar,
+.A-IDEA,
+.projectdescription,
+.projectdescriptiontext,
+.subtitles,
+.subtitletexts {
+    position: relative;
+    z-index: 2;
+}
+
 .aidea-stage {
-    min-height: 100vh;
+    position: fixed;
+    inset: 0;
+    z-index: 1;
     display: grid;
     place-items: center;
     overflow: visible;
+    opacity: 0.12;
+    pointer-events: none;
+    transform: translateY(calc(0px - var(--stage-scroll-offset, 0px)));
+    transition: opacity 300ms ease-out;
 }
 
 .aidea-stack {
@@ -121,7 +138,7 @@ a:hover {
     width: min(100%, 960px);
     aspect-ratio: 16 / 9;
     margin: 0;
-    margin-top:500px;
+    transform: translateY(var(--artwork-offset-y, 0px)) scale(var(--artwork-zoom, 1));
 }
 
 .aidea-stack img {
@@ -133,6 +150,68 @@ a:hover {
     transform: translate(-50%, -50%);
     transform-origin: 50% 43.9%;
     object-fit: contain;
+    pointer-events: none;
+}
+
+.aidea-stack svg.aidea7 {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 280%;
+    height: 280%;
+    overflow: visible;
+    transform: translate(-50%, -50%);
+    transform-origin: 50% 43.9%;
+}
+
+.aidea-stack .reveal-trigger {
+    cursor: pointer;
+    pointer-events: stroke;
+}
+
+.aidea-stack .reveal-trigger line {
+    fill: none;
+    stroke: transparent;
+    stroke-width: 24px;
+    pointer-events: stroke;
+}
+
+.aidea-stack .reveal-trigger rect {
+    fill: transparent;
+    pointer-events: all;
+}
+
+.aidea-stack .reveal-trigger:focus-visible line {
+    stroke: #f2f2f2;
+    stroke-width: 6px;
+}
+
+.aidea-stack .reveal-trigger:focus-visible rect {
+    stroke: #f2f2f2;
+    stroke-width: 3px;
+}
+
+.aidea-stack svg.aidea1-trigger {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    z-index: 3;
+    width: 280%;
+    height: 280%;
+    overflow: visible;
+    transform: translate(-50%, -50%);
+    transform-origin: 50% 43.9%;
+    pointer-events: none;
+}
+
+.aidea-stack .aidea1-trigger .reveal-trigger {
+    pointer-events: all;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .aidea-stage {
+        transition: none;
+    }
 }
 
 .aidea-stack img.aidea21 {
@@ -141,6 +220,47 @@ a:hover {
 
 .aidea-stack img.aidea13 {
     transform-origin: 64.18% 9.35%;
+}
+
+.aidea-stack img.bottom-right-content {
+    transform: translate(-50%, -50%) scale(.8);
+    transform-origin: 61.24% 50.45%;
+}
+
+.aidea-stack img:is(
+    [data-piece="2012-present"],
+    .aidea14,
+    .aidea15,
+    .whereisaideafrom,
+    .aidea16,
+    .aidea17,
+    .aidea18,
+    .aidea19,
+    .aidea20,
+    .aidea21,
+    .now
+) {
+    width: 224%;
+}
+
+.aidea-stack img:is(
+    [data-piece="2012-present"],
+    .aidea14,
+    .aidea15,
+    .whereisaideafrom,
+    .aidea16,
+    .aidea17,
+    .aidea18,
+    .aidea19,
+    .aidea20,
+    .aidea21
+) {
+    height: 224%;
+}
+
+.aidea-stack img.now {
+    height: 448%;
+    transform: translate(-50%, -25%);
 }
 
 .aidea-stack img.rotating {
@@ -169,6 +289,142 @@ a:hover {
     margin-top: 300px;
 }
 
+.aidea-stage-scroll-space {
+    height: calc(90vh + min(100vw, 900px) - 1500px);
+    pointer-events: none;
+}
+
+.aidea-gallery {
+    position: relative;
+    z-index: 2;
+    width: 100vw;
+    margin: 40px 0 240px calc(50% - 50vw - 8px);
+    padding: 0 0 1000px;
+    color: #f2f2f2;
+    text-align: center;
+}
+
+.aidea-carousel__scene {
+    position: relative;
+    z-index: 0;
+    width: min(100%, 1240px);
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+    perspective: 2200px;
+}
+
+.aidea-gallery__video {
+    display: block;
+    width: min(100%, 1240px);
+    height: auto;
+    margin: 40px auto 0;
+}
+
+.aidea-carousel {
+    position: relative;
+    overflow: hidden;
+}
+
+.aidea-carousel__ring {
+    position: absolute;
+    inset: 0;
+    transform: rotateY(var(--carousel-rotation, 0deg));
+    transform-style: preserve-3d;
+    transition: transform 850ms cubic-bezier(0.22, 0.68, 0.28, 1);
+}
+
+.aidea-carousel__panel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: min(46vw, 575px);
+    aspect-ratio: 16 / 9;
+    margin: 0;
+    overflow: hidden;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    backface-visibility: hidden;
+    transition: transform 850ms cubic-bezier(0.22, 0.68, 0.28, 1);
+    transform:
+        translate(-50%, -50%)
+        rotateY(var(--panel-angle))
+        translateZ(min(41vw, 615px))
+        scale(var(--panel-scale, 0.78));
+}
+
+.aidea-carousel__panel[aria-hidden="false"] {
+    --panel-scale: 1;
+}
+
+.aidea-carousel__panel img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.aidea-carousel__hit-areas {
+    position: absolute;
+    inset: 0;
+    right: 0;
+    left: 0;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+}
+
+.aidea-carousel__hit-areas button {
+    width: 50%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.aidea-carousel__hit-areas button:focus-visible {
+    outline: 2px solid rgb(242 242 242 / 80%);
+    outline-offset: -8px;
+}
+
+.aidea-carousel__status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
+@media (max-width: 600px) {
+    .aidea-gallery {
+        padding: 0;
+    }
+
+    .aidea-carousel__scene {
+        perspective: 1000px;
+    }
+
+    .aidea-carousel__panel {
+        width: 48vw;
+        transform:
+            translate(-50%, -50%)
+            rotateY(var(--panel-angle))
+            translateZ(min(65vw, 300px))
+            scale(var(--panel-scale, 0.78));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .aidea-carousel__ring,
+    .aidea-carousel__panel {
+        transition: none;
+    }
+}
+
 @keyframes spin {
     from {
         transform: translate(-50%, -50%) rotate(0deg);
@@ -177,3 +433,19 @@ a:hover {
         transform: translate(-50%, -50%) rotate(360deg);
     }
 }
+
+.gallerytitle {
+    display: flex;
+    flex-direction: row;
+    margin-left:110px;
+    margin-top:2000px;
+    gap:200px;
+    width:525px;
+    height: 0.3%;
+    background-image: linear-gradient(90deg, rgb(1,1,1), rgb(29,64,198))
+    }
+
+.gallerytitle div {
+    font-weight:bold;
+    color:rgb(182, 184, 191);
+    }

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Réteg_1" data-name="Réteg 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="#fff">
+  <g transform="translate(740.28 826.65) scale(.8) translate(-740.28 -826.65)">
+  <rect x="741.05" y="826.65" width="58.58" height="22.46" fill="none" stroke="#fff" stroke-linecap="round" stroke-miterlimit="10" stroke-width=".98"/>
+  <text transform="translate(752.81 842.32)" font-family="Rajdhani-Semibold, Rajdhani" font-size="12" font-weight="600" letter-spacing=".1em"><tspan x="0" y="0">1900’S</tspan></text>
+  <text transform="translate(741.81 869.42)" font-family="Rajdhani-Semibold, Rajdhani" font-size="12" font-weight="600"><tspan letter-spacing=".1em"><tspan x="0" y="0">Alan Turing: The Turring Test</tspan></tspan><tspan x="0" y="14.4" letter-spacing="2.76em">	</tspan><tspan x="36" y="14.4" letter-spacing=".1em">used to measure computer</tspan><tspan x="0" y="28.8" letter-spacing="2.76em">	</tspan><tspan x="36" y="28.8" letter-spacing=".1em">intelligence (1950)</tspan></text>
+  <text transform="translate(740.28 965.9)" font-family="Rajdhani-Semibold, Rajdhani" font-size="12" font-weight="600"><tspan letter-spacing=".1em"><tspan x="0" y="0">Arthur Samuel uses term</tspan></tspan><tspan letter-spacing=".1em"><tspan x="0" y="14.4">”machine learning” (1959)</tspan></tspan></text>
+  <text transform="translate(740.28 1005.21)" font-family="Rajdhani-Semibold, Rajdhani" font-size="12" font-weight="600" letter-spacing=".1em"><tspan x="0" y="0">Joseph Weizenbaum creates</tspan><tspan x="0" y="14.4">first “chatterbot”, ELIZA (1966)</tspan></text>
+  <text transform="translate(740.28 1045.92)" font-family="Rajdhani-Semibold, Rajdhani" font-size="12" font-weight="600" letter-spacing=".1em"><tspan x="0" y="0">Fifth Generation Computer Project</tspan><tspan x="0" y="14.4">in Japan (1981)</tspan></text>
+  <text transform="translate(740.56 923.19)" font-family="Rajdhani-Semibold, Rajdhani" font-size="12" font-weight="600" letter-spacing=".1em"><tspan x="0" y="0">John McCarthy uses term</tspan><tspan x="0" y="14.4">”artificial intelligence” (1950)</tspan></text>
+  </g>
+</svg>

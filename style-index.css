@@ -1,7 +1,7 @@
   body {
         background-color: rgb(231, 231, 231);
         font-family: Helvetica;
-        background-image: url(webdesignhatter.png) ;
+        background-image: url("website fokep.jpg");
         height: 100 vh;
         background-size:cover;
         background-position:fixed;
@@ -18,13 +18,13 @@
        }
       .nemtom {
         margin-left: 530px;
-        margin-top: 415px;
-        font-size: 14px;
+        margin-top: 413px;
+        font-size: 15px;
       }
 
       a {
         text-decoration: none;
-        color:#000000
+        color:#ff0000
       }     
       a:active {
         text-decoration: none;
@@ -32,6 +32,6 @@
 
       a:hover {
         text-decoration: none;
-        color:rgb(255, 255, 255)
+        color:rgb(1, 1, 1)
       }
        
